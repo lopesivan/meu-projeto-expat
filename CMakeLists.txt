@@ -5,7 +5,6 @@ find_package(EXPAT REQUIRED)
 
 add_executable(expat_demo main.cpp)
 
-target_link_libraries(expat_demo PRIVATE EXPAT::EXPAT)
-
+target_link_libraries(expat_demo PRIVATE expat::expat)
 set_target_properties(expat_demo PROPERTIES RUNTIME_OUTPUT_DIRECTORY
                                             ${CMAKE_BINARY_DIR}/bin)
